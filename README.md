@@ -184,7 +184,7 @@ A Python-based monitoring project designed to detect application log errors, ass
 
 **Current limitation:** This is a development-stage project and is not production-ready. It is not offered as a production monitoring service.
 
-**Repository:** Available on request / link to be added.
+**Repository:** Available on request.
 
 ---
 
