@@ -125,12 +125,6 @@ A static e-commerce demonstration website containerized with Docker and deployed
 - GitHub: https://github.com/mayuriii-13/nexvion
 - Docker Hub: https://hub.docker.com/r/mayurii13/nexvion
 
-**Screenshots to be added:**
-- Successful GitHub Actions workflow.
-- AWS S3 deployment.
-- Docker Hub repository.
-- Website homepage.
-
 ---
 
 ### 2. TalentFlow AI – Recruitment Management Demo
